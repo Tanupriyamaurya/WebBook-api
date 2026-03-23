@@ -1,63 +1,71 @@
 import React, { useState } from 'react';
 
 import { styled, Box, Typography} from "@mui/material";
-import { secondaryNavData } from '../../../data/data';
-import playstore from '../../../assets/playstore.png'
-import whatsapp from '../../../assets/whatsapp.jpg'
-import MenuIcon from '@mui/icons-material/Menu';
-import { categories } from '../../../data/data';
 
-const CategoryRow = ({onCategoryClick}) => {
-    const [open, setOpen] = useState(false);
+import playstore from '../../../assets/playstore.png';
+import whatsapp from '../../../assets/whatsapp.jpg';
+import MenuIcon from '@mui/icons-material/Menu';
+
+const CategoryRow = ({ onCategoryClick, categories, menuCategories }) => {
+  const [open, setOpen] = useState(false);
 
   return (
     <>
-    <RowContainer data-testid="category-row" >
+      <RowContainer>
 
+        {/* Menu Button */}
         <MenuButton onClick={() => setOpen(!open)}>
-    <MenuIcon />
-  </MenuButton>
-  
-      <SliderWrapper>
-        {secondaryNavData.map((obj, index) => (
-          <Item key={index}
-          onClick={()=>{  console.log("clicked:", obj.label);
-onCategoryClick(obj.label)}}
-          sx={{cursor:"pointer"}}>
-            <ItemImg src={obj.icon} alt={obj.label} />
-            <ItemText>{obj.label}</ItemText>
-          </Item>
-        ))}
-      </SliderWrapper>
+          <MenuIcon />
+        </MenuButton>
 
-      <RightButtons>
-  <PlayStoreBox>
-    <PlayStoreImg src={playstore} alt="Play Store" />
-    <PlayStoreText>Download App</PlayStoreText>
-  </PlayStoreBox>
-<WhatsAppBox>
-    <WhatsAppImg src={whatsapp} alt="WhatsApp" />
-    <WhatsAppText>Chat With US</WhatsAppText>
-  </WhatsAppBox>
-  
-</RightButtons>
+        {/* 🔥 Secondary Nav (Safe Mapping) */}
+        <SliderWrapper>
+          {categories?.map((obj, index) => (
+            <Item
+              key={index}
+              onClick={() => onCategoryClick(obj?.label)}
+            >
+              <ItemImg src={obj?.icon} alt={obj?.label || "icon"} />
+              <ItemText>{obj?.label}</ItemText>
+            </Item>
+          ))}
+        </SliderWrapper>
 
-    </RowContainer>
-    {open && (
+        {/* Right Buttons */}
+        <RightButtons>
+          <PlayStoreBox>
+            <PlayStoreImg src={playstore} alt="Play Store" />
+            <PlayStoreText>Download App</PlayStoreText>
+          </PlayStoreBox>
+
+          <WhatsAppBox>
+            <WhatsAppImg src={whatsapp} alt="WhatsApp" />
+            <WhatsAppText>Chat With Us</WhatsAppText>
+          </WhatsAppBox>
+        </RightButtons>
+
+      </RowContainer>
+
+      {/* 🔥 Dropdown Menu */}
+      {open && (
         <CategoryPanel>
-          {categories.map((cat, index) => (
+          {menuCategories?.map((cat, index) => (
             <CategoryColumn key={index}>
-              <CategoryTitle>{cat.title}</CategoryTitle>
-              {cat.items.map((item, i) => (
-                <CategoryItem key={i}>{item}</CategoryItem>
+              <CategoryTitle>{cat?.title}</CategoryTitle>
+
+              {cat?.items?.map((item, i) => (
+                <CategoryItem key={i}>
+                  {typeof item === "string" ? item : item?.label}
+                </CategoryItem>
               ))}
+
             </CategoryColumn>
           ))}
         </CategoryPanel>
-    )}
-</>
-  )
-}
+      )}
+    </>
+  );
+};
 
 export default CategoryRow;
 const RowContainer = styled(Box)`

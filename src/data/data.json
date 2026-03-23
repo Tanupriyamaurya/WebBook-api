@@ -1,0 +1,144 @@
+{
+  "secondaryNavData": [
+    { "icon": "https://cdn-icons-png.flaticon.com/512/29/29302.png", "label": "School Books" },
+    { "icon": "https://cdn-icons-png.flaticon.com/512/2232/2232688.png", "label": "College Books" },
+    { "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135755.png", "label": "Competitive Exams" },
+    { "icon": "https://cdn-icons-png.flaticon.com/512/2702/2702134.png", "label": "E-Books" },
+    { "icon": "https://cdn-icons-png.flaticon.com/512/1001/1001371.png", "label": "Notes & Guides" },
+    { "icon": "https://cdn-icons-png.flaticon.com/512/1995/1995704.png", "label": "Author Corner" }
+  ],
+
+  "categories": [
+    {
+      "title": "School Books",
+      "items": [
+        "NCERT Class 6–10",
+        "CBSE Sample Papers",
+        "ICSE Textbooks",
+        "State Board Books"
+      ]
+    },
+    {
+      "title": "College Books",
+      "items": [
+        "Engineering Books",
+        "Medical Entrance Books",
+        "BBA / MBA Notes",
+        "Commerce Study Material"
+      ]
+    },
+    {
+      "title": "Competitive Exams",
+      "items": [
+        "UPSC Preparation",
+        "SSC Question Papers",
+        "Banking Study Guides",
+        "Railway Exam Books"
+      ]
+    },
+    {
+      "title": "E-Books",
+      "items": [
+        "Free PDF Books",
+        "Premium Study Material",
+        "Short Revision Guides"
+      ]
+    }
+  ],
+
+  "carouselData": [
+    { "id": 1, "url": "https://wowslider.com/sliders/demo-76/data1/images/bookshelf349946_1280.jpg" },
+    { "id": 2, "url": "https://textbookbureau.odisha.gov.in/upload/image/slider1.jpg" },
+    { "id": 3, "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBwg9oaA3nFrFMLbAzOaP9gE59Od_Tp3JyPQ&s" }
+  ],
+
+  "productsData": [
+    {
+      "id": 1,
+      "title": "Intermediate Katha Bharati",
+      "author": "Dr Ramesh Kumar Upadhyay",
+      "availability": "New",
+      "price": 200
+    },
+    {
+      "id": 2,
+      "title": "Information Practice NCERT Class 11",
+      "author": "NCERT",
+      "availability": "Used",
+      "price": 560
+    },
+    {
+      "id": 3,
+      "title": "Preparing Your Child For School",
+      "author": "Robert G. Barnes",
+      "availability": "Used",
+      "price": 200
+    }
+  ],
+
+  "childrenBooks": [
+    {
+      "id": 1,
+      "title": "Harry Potter",
+      "price": 250,
+      "availability": "New"
+    },
+    {
+      "id": 2,
+      "title": "The Jungle Book",
+      "price": 200,
+      "availability": "New"
+    },
+    {
+      "id": 3,
+      "title": "Charlie and the Chocolate Factory",
+      "price": 300,
+      "availability": "Used"
+    }
+  ],
+
+  "schoolBooks": [
+    {
+      "id": 1,
+      "title": "NCERT Mathematics Class 10",
+      "author": "NCERT",
+      "availability": "In Stock"
+    },
+    {
+      "id": 2,
+      "title": "NCERT Science Class 9",
+      "author": "NCERT",
+      "availability": "In Stock"
+    }
+  ],
+
+  "collegeBooks": [
+    {
+      "id": 101,
+      "title": "Engineering Mathematics",
+      "author": "B.S. Grewal",
+      "availability": "In Stock"
+    },
+    {
+      "id": 102,
+      "title": "Data Structures and Algorithms",
+      "author": "A. M. Tanenbaum",
+      "availability": "In Stock"
+    }
+  ],
+
+  "competitiveBooks": [
+    {
+      "id": 201,
+      "title": "SSC Reasoning",
+      "author": "Arihant",
+      "availability": "In Stock"
+    },
+    {
+      "id": 202,
+      "title": "SSC Quantitative Aptitude",
+      "author": "R.S. Aggarwal",
+      "availability": "In Stock"
+    }
+  ]
+}
